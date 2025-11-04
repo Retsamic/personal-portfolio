@@ -1,0 +1,243 @@
+:root {
+  --primary-color: #007bff;
+  --secondary-color: purple;
+  --text-color: #333;
+}
+
+/* Enable smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text-color);
+  line-height: 1.6; /* [cite: 892] */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+h1, h2, h3 {
+  margin-bottom: 1rem; /* [cite: 893] */
+}
+
+p {
+  margin-bottom: 1rem; /* [cite: 95, 893] */
+}
+
+a {
+  color: black;
+  font-weight: 900;
+  text-decoration: none; /* [cite: 885] */
+}
+
+#name{
+    color: purple;
+}
+
+#main-header {
+    background-color: var(--secondary-color);
+    padding: 0.2rem;
+}
+
+.main-nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+.main-nav li {
+    margin: 0.6rem;
+}
+
+/* Center the main content area (welcome/hero) */
+.page-container {
+  display: flex;
+  align-items: center;    /* vertical centering */
+  justify-content: center; /* horizontal centering */
+  padding: 1rem;
+  padding-top: 3rem;
+}
+
+#main-content {
+  text-align: center;
+  font-size: 1.4rem;
+  max-width: 700px;
+  width: 100%;
+}
+
+/* Style for each section */
+.section {
+  min-height: 100vh;
+  padding: 4rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Add some spacing between sections */
+.section:not(:last-child) {
+  margin-bottom: 2rem;
+}
+
+#profile-pic {
+  display: block;
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid rgb(0, 0, 0);
+  margin: 0 auto 1rem; /* center and add spacing below */
+  margin-bottom: 3rem;
+}
+
+#profile-pic:hover {
+  border: 5px solid rgb(110, 35, 110);
+}
+
+footer {
+    background-color: var(--secondary-color);
+    padding: 1rem;
+    margin-top: auto;  /* This pushes the footer to the bottom */
+    width: 100%;
+}
+
+#copyright {
+    text-align: center;
+    margin: 0;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+.project-gallery {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 10px; 
+}
+
+.project-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 8px;
+  text-align: center;
+}
+
+body.dark-mode {
+    background-color: #333;
+    color: #f4f4f4;
+}
+
+.dark-mode a {
+  color: #00aaff;
+}
+
+.dark-mode #main-header, .dark-mode footer {
+  background-color: #222;
+}
+
+/* Responsive: tablet and small desktop */
+@media (max-width: 768px) {
+  /* Header & nav: slightly smaller and allow wrapping */
+  #main-header {
+    padding: 0.3rem 0;
+  }
+
+  .main-nav ul {
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+
+  .main-nav li {
+    margin: 0 0.4rem;
+  }
+
+  .main-nav a {
+    font-size: 0.95rem;
+  }
+
+  /* Layout: stack the main content vertically */
+  .page-container {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 1.5rem;
+  }
+
+  /* Make each section fit better on smaller screens */
+  .section {
+    min-height: 70vh;
+    padding: 3rem 1rem;
+  }
+
+  /* Profile pic smaller on tablets */
+  #profile-pic {
+    width: 180px;
+    height: 180px;
+    margin-bottom: 2rem;
+  }
+
+  /* Project gallery: 2 columns on tablet */
+  .project-gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .project-card {
+    padding: 12px;
+  }
+}
+
+/* Responsive: phones and very small screens */
+@media (max-width: 480px) {
+  #main-header {
+    padding: 0.2rem 0;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main-nav li {
+    margin: 0.25rem 0;
+  }
+
+  .main-nav a {
+    font-size: 0.95rem;
+    padding: 0.2rem 0.4rem;
+  }
+
+  .page-container {
+    padding-top: 1rem;
+  }
+
+  .section {
+    min-height: auto; /* let content define height on phones */
+    padding: 1.5rem 1rem;
+  }
+
+  #profile-pic {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 1rem;
+  }
+
+  .project-gallery {
+    grid-template-columns: 1fr; /* single column for project cards */
+  }
+
+  footer {
+    padding: 0.75rem;
+  }
+}
