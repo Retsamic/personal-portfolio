@@ -40,11 +40,11 @@ a {
 }
 
 #name{
-    color: purple;
+    color: #3C096C;
 }
 
 #main-header {
-    background-color: var(--secondary-color);
+    background-color: #5A189A;
     padding: 0.2rem;
 }
 
@@ -67,6 +67,10 @@ a {
   padding-top: 3rem;
 }
 
+#hero {
+  margin-bottom: 10rem;
+}
+
 #main-content {
   text-align: center;
   font-size: 1.4rem;
@@ -86,7 +90,7 @@ a {
 
 /* Add some spacing between sections */
 .section:not(:last-child) {
-  margin-bottom: 2rem;
+  margin-bottom: 4rem;
 }
 
 #profile-pic {
@@ -109,6 +113,8 @@ footer {
     padding: 1rem;
     margin-top: auto;  /* This pushes the footer to the bottom */
     width: 100%;
+    font-weight: 600;
+    color: black;
 }
 
 #copyright {
@@ -120,10 +126,20 @@ footer {
     text-decoration: underline;
 }
 
-.project-gallery {
+#projects {
+  width: 100vw;  /* Full viewport width */
+  margin-left: calc(-50vw + 50%);  /* Center the section */
+  margin-right: calc(-50vw + 50%);
+  padding: 4rem 0;  /* Keep vertical padding, remove horizontal */
+}
+
+/* Container for project content to keep it centered */
+#projects .project-gallery {
     display: grid;
     grid-template-columns: auto auto auto;
-    padding: 10px; 
+    max-width: 1200px;  /* or whatever width you want */
+    margin: 0 auto;  /* center the content */
+    padding: 0 1rem;  /* add some padding on the sides */
 }
 
 .project-card {
